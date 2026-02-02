@@ -1,0 +1,41 @@
+﻿@{
+    ViewData["Title"] = "Prices";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>
+    Use the calculator below to estimate the price of your piano lessons!
+</p>
+
+<h2>Lesson Price Calculator</h2>
+
+<div class="row">
+    <div class="col-md-6">
+
+        <div class="form-group mb-3">
+            <label class="form-label">Hours Needed:</label>
+            <input type="number" class="form-control" id="txtHours" placeholder="Enter hours" />
+        </div>
+
+        <div class="form-group mb-3">
+            <label class="form-label">Hourly Rate:</label>
+            <div class="input-group">
+                <span class="input-group-text">$</span>
+                <input type="text" class="form-control" id="txtRate" value="40.00" readonly />
+            </div>
+        </div>
+
+        <button id="btnCalculate" class="btn btn-primary">Calculate Total</button>
+
+        <div class="form-group mt-3">
+            <label class="form-label">Total Cost:</label>
+            <input type="text" class="form-control" id="txtTotal" readonly />
+        </div>
+
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/calculator.js"></script>
+}
